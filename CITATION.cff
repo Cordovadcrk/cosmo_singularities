@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si utiliza este software, cite la versión archivada en Zenodo."
+title: "cosmo_singularities"
+type: software
+authors:
+  - family-names: "Córdova Rojas"
+    given-names: "Ignacio"
+version: "1.0.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/Cordovadcrk/cosmo_singularities"
+license: "MIT"
