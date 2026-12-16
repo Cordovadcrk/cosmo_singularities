@@ -115,6 +115,6 @@ python -m unittest discover -s tests -v
 
 La integración continua repite esta verificación en cada actualización del repositorio.
 
-## Licencia y cita
+## Licencia
 
-La licencia y el formato de cita todavía deben ser definidos por el autor. No se concede una licencia de reutilización desde este repositorio hasta que se incorpore un archivo `LICENSE`; también se recomienda añadir `CITATION.cff` antes de la publicación definitiva.
+Este proyecto está distribuido bajo la licencia BSD 3-Clause. Consulta el archivo [LICENSE](LICENSE).
